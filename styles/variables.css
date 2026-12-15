@@ -1,1 +1,35 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  /* Шрифты */
+  --font-main: "Inter", "Arial", sans-serif;
+  --font-accent: "PressStart2P", "Courier New", monospace;
+  --font-weight-text: 410;
+  --font-weight-title: 715;
+
+  /* --- Цвета --- */
+  --accent-color: #000;
+  --contour-color: #000;        /* контур сердца */
+  --animation-fill-color: #f00; /* красная заливка */
+  --label-stroke-color: #000;   /* обводка лейбла */
+  --button-text-color: #fff;    /* текст кнопок (с mix-blend-mode) */
+  --button-bg-color: #fff;
+
+  /* --- Ширина контента --- */
+  --content-width: clamp(320px, 100% - 40px, 700px);
+
+  /* --- Фон страницы --- */
+  --page-background:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+}
+
+.page {
+  font-family: var(--font-main);
+  font-variation-settings: "wght" var(--font-weight-text);
+}
+
+.card__title {
+  font-variation-settings: "wght" var(--font-weight-title);
+}
